@@ -1,14 +1,23 @@
 <!DOCTYPE html>
-<!-- MINI GUIADA · SINDICACIÓN · Página del club. En el reto añadirás
-     en el <head> los enlaces a sus dos canales. -->
+<!-- MINI GUIADA · SINDICACIÓN · Página del club. En el reto añadirás en el <head> los enlaces a sus dos canales. -->
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Club de Senderismo Cumbre</title>
+    
+    <!-- Enlaces automáticos para lectores de feeds -->
+    <link rel="alternate" type="application/rss+xml" title="Noticias del Club de Senderismo Cumbre (RSS)" href="rss.xml">
+    <link rel="alternate" type="application/atom+xml" title="Noticias del Club de Senderismo Cumbre (Atom)" href="atom.xml">
 </head>
 <body>
     <h1>Club de Senderismo Cumbre</h1>
     <p>Suscríbete a nuestras novedades y te avisaremos de cada salida.</p>
+    
+    <!-- Enlaces visibles en azul en la página -->
+    <ul>
+        <li><a href="rss.xml">Suscribirse por RSS</a></li>
+        <li><a href="atom.xml">Suscribirse por Atom</a></li>
+    </ul>
 </body>
 </html>
